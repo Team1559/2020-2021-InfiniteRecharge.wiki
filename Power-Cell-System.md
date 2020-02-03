@@ -1,0 +1,1 @@
+Our power cell system consists of a Falcon 500 as our shooter, two Talon SRX's as our power cell storage, a Talon SRX as our intake and a talon SRX as our feeder from the storage to the shooter.
