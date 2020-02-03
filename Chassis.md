@@ -1,0 +1,1 @@
+The chassis is a tank drive that uses 4 Neos and Spark Maxes in pairs of 2. The chassis features a two speed gearbox that shifts automatically using compressed air.
