@@ -1,0 +1,1 @@
+The control panel spinner uses a color sensor and a Talon SRX to spin the control panel 3.5 times and position it on a color
