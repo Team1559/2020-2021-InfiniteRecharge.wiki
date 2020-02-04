@@ -1,1 +1,1 @@
-Please support us by not bulling us :D
+Please support us by not bullying us :D
