@@ -1,4 +1,2 @@
-# Sidebar
-
-I Don't know what to right here soo...
-:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:D:
+# Why software is important
+Software is important because it is vital for robot and everyday life functionality, the device you are reading this on is using software to function. So make sure your software team is prepared for the challenges that await them.
