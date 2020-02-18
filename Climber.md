@@ -2,4 +2,4 @@ The climber uses a Falcon as a winch motor and a Talon SRX to level the bar whil
 we are currently testing the climber mechanism.
  
 ## What we are Currently Doing
-The software is fully functional but the mechanical system has broken.
+Testing the climber for durability and speed
