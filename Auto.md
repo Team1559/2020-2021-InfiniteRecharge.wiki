@@ -1,4 +1,4 @@
 Our auto uses a Navx IMU, the [chassis](https://github.com/Team1559/2020-InfiniteRecharge/wiki/Chassis), and [power cell system](https://github.com/Team1559/2020-InfiniteRecharge/wiki/Power-Cell-System) to drive past the line and shoot three power cells into the upper target
 
 ## What we are Currently Doing
-Testing auto for bugs
+adding the ability to pick up 2 more power cells in auto
