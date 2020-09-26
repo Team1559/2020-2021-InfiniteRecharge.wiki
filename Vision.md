@@ -1,1 +1,4 @@
-Vision
+Our vison system uses a limelight 2+ to align with the upper port and adjust shooter power, distance, or shooter angle to score on the upper port
+
+## What we are Currently Doing
+Writing code for the limelight.
