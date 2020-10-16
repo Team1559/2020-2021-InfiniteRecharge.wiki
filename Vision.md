@@ -2,6 +2,6 @@ Our vison system uses a limelight 2+ to align with the upper port and drive into
 
 
 
-** Might not happen due to restrictions due to covid or time constraints
+** Might not happen due to restrictions due to the covid or time constraints or our team deciding not to do first at home
 ## What we are Currently Doing
-preparing to write code for motion profiling or pathfinding and waiting code for the limelight
+Writing code for motion profiling and waiting to test code for the limelight
